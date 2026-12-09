@@ -1,0 +1,9 @@
+refId,type,value,linkText
+author,metadata,mehm8128,
+authorEmail,metadata,mehm8128@gmail.com,
+title,metadata,HTML Image Element with alt,
+reference,metadata,reference/2026-12-07/img-alt.html,Test Case Page for HTML Image Element with alt
+designPattern,metadata,https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img,MDN Image Reference
+example,metadata,https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img#examples,MDN Image Examples
+@alt,htmlAam,@alt,@alt
+img,htmlAam,img,img

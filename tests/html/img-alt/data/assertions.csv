@@ -1,0 +1,3 @@
+assertionId,priority,assertionStatement,assertionPhrase,refIds
+nameW3c,1,"Name of the image, 'W3C', is conveyed","convey name of the image, 'W3C'",@alt
+roleImage,1,Role 'image' is conveyed,convey role 'image',img @alt

@@ -1,0 +1,5 @@
+testId,command,settings,assertionExceptions,presentationNumber
+navForwardsToImgAlt,down,virtualCursor,,1.0
+navForwardsToImgAlt,g,virtualCursor,,1.1
+navBackToImgAlt,up,virtualCursor,,2.0
+navBackToImgAlt,shift+g,virtualCursor,,2.1

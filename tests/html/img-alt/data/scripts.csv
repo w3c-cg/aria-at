@@ -1,0 +1,3 @@
+setupScript,setupScriptDescription
+setFocusAfterImgAlt,sets focus on a link after the image element under test
+setFocusBeforeImgAlt,sets focus on a link before the image element under test

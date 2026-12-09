@@ -1,0 +1,5 @@
+testId,command,settings,assertionExceptions,presentationNumber
+navForwardsToImgAlt,down,browseMode,,1.0
+navForwardsToImgAlt,g,browseMode,,1.1
+navBackToImgAlt,up,browseMode,,2.0
+navBackToImgAlt,shift+g,browseMode,,2.1

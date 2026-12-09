@@ -1,0 +1,5 @@
+testId,command,settings,assertionExceptions,presentationNumber
+navForwardsToImgAlt,ctrl+opt+right,,,1
+navForwardsToImgAlt,ctrl+opt+cmd+g,,,1.1
+navBackToImgAlt,ctrl+opt+left,,,2
+navBackToImgAlt,ctrl+opt+cmd+shift+g,,,2.1
