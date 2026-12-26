@@ -30,7 +30,7 @@
     "minimist": "^1.2.8",
     "mustache": "^4.2.0",
     "node-html-parser": "^6.1.13",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.6",
     "simple-git": "^3.36.0"
   },
   "devDependencies": {
